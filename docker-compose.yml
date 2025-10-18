@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  minecraft-forge:
+    build: .
+    container_name: minecraft-forge-server
+    ports:
+      - "25565:25565"
+    volumes:
+      # Monte le monde et les configurations pour persistence
+      - ./world:/minecraft/world
+      - ./config:/minecraft/config
+      - ./mods:/minecraft/mods
+      - ./logs:/minecraft/logs
+      - ./backups:/minecraft/backups
+      - ./server.properties:/minecraft/server.properties
+    environment:
+      - EULA=TRUE
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+    deploy:
+      resources:
+        limits:
+          memory: 6G
+        reservations:
+          memory: 5G

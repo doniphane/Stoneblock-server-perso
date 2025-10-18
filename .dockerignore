@@ -1,0 +1,14 @@
+# Ignore les fichiers inutiles pour le build
+*.log
+logs/
+backups/*.zip
+.mixin.out/
+Install.bat
+Install.sh
+Instructions.txt
+LaunchServer.bat
+LaunchServer.sh
+settings.bat
+settings.sh
+forge-*-installer.jar
+forge-*-installer.jar.log

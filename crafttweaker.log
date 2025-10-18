@@ -1,0 +1,446 @@
+[PREINITIALIZATION][SERVER][INFO] Thank you to the Patreon supporters below and others who make CraftTweaker possible!
+Jonathan McManus
+Peregrinus11
+NickT
+Ncc1702
+DreamThorn
+embeddedt
+Spencer Gilbert
+Hooley
+Jellycraft
+Pongo Sapiens
+Quaternary
+Jessie Sims
+Belathus
+Ivy_
+NerdyWhiteGuy
+Genryu
+Lucas
+Zuniroa
+Jordan Pineo
+If you want to support the mod, checkout https://patreon.com/jaredlll08?s=crtmod
+
+[PREINITIALIZATION][SERVER][INFO] Current loaders after merging: [[preinit]]
+[PREINITIALIZATION][SERVER][INFO] Loading scripts for loader with names [preinit]
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: 00_OreDict.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: aa.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: AE2.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: Avaritia.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: cyclic.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: ex2.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: Furnace.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: IE.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: lore.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: mekanism.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: mysticalagradditions.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: ProjectE.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: remove.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: shapedrecipes.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: shapelessrecipes.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: TE.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: tinkers.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: TP.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] Completed script loading in: 2ms
+[INITIALIZATION][SERVER][INFO] CraftTweaker: Building registry
+[INITIALIZATION][SERVER][INFO] CraftTweaker: Successfully built item registry
+[INITIALIZATION][SERVER][INFO] Current loaders after merging: [[preinit], [recipeevent | crafttweaker]]
+[INITIALIZATION][SERVER][INFO] Loading scripts for loader with names [crafttweaker | recipeevent]
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: 00_OreDict.zs}
+[INITIALIZATION][SERVER][INFO] Removing Wooden Hoe from ore dictionary entry toolHoe
+[INITIALIZATION][SERVER][INFO] Removing Iron Hoe from ore dictionary entry toolHoe
+[INITIALIZATION][SERVER][INFO] Removing Stone Hoe from ore dictionary entry toolHoe
+[INITIALIZATION][SERVER][INFO] Removing Diamond Hoe from ore dictionary entry toolHoe
+[INITIALIZATION][SERVER][INFO] Removing Golden Hoe from ore dictionary entry toolHoe
+[INITIALIZATION][SERVER][INFO] Adding Lava Bucket to ore dictionary entry listAlllava
+[INITIALIZATION][SERVER][INFO] Adding Water Bucket to ore dictionary entry listAllwater
+[INITIALIZATION][SERVER][INFO] Adding Lava Egg to ore dictionary entry listAlllava
+[INITIALIZATION][SERVER][INFO] Adding Water Egg to ore dictionary entry listAllwater
+[INITIALIZATION][SERVER][INFO] Adding Stone Rod to ore dictionary entry stickStone
+[INITIALIZATION][SERVER][INFO] Adding item.microblockcbe:stone_rod.name to ore dictionary entry stickStone
+[INITIALIZATION][SERVER][INFO] Adding Dragon Scale to ore dictionary entry dragonScale
+[INITIALIZATION][SERVER][INFO] Removing Yellorium Ingot from ore dictionary entry ingotUranium
+[INITIALIZATION][SERVER][INFO] Adding Oak Wood Planks to ore dictionary entry vanillaPlankWood
+[INITIALIZATION][SERVER][INFO] Adding Spruce Wood Planks to ore dictionary entry vanillaPlankWood
+[INITIALIZATION][SERVER][INFO] Adding Birch Wood Planks to ore dictionary entry vanillaPlankWood
+[INITIALIZATION][SERVER][INFO] Adding Jungle Wood Planks to ore dictionary entry vanillaPlankWood
+[INITIALIZATION][SERVER][INFO] Adding Acacia Wood Planks to ore dictionary entry vanillaPlankWood
+[INITIALIZATION][SERVER][INFO] Adding Dark Oak Wood Planks to ore dictionary entry vanillaPlankWood
+[INITIALIZATION][SERVER][INFO] Adding Oak Wood to ore dictionary entry vanillaLogWood
+[INITIALIZATION][SERVER][INFO] Adding Spruce Wood to ore dictionary entry vanillaLogWood
+[INITIALIZATION][SERVER][INFO] Adding Birch Wood to ore dictionary entry vanillaLogWood
+[INITIALIZATION][SERVER][INFO] Adding Jungle Wood to ore dictionary entry vanillaLogWood
+[INITIALIZATION][SERVER][INFO] Adding Acacia Wood to ore dictionary entry vanillaLogWood
+[INITIALIZATION][SERVER][INFO] Adding Dark Oak Wood to ore dictionary entry vanillaLogWood
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: aa.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: AE2.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: Avaritia.zs}
+[INITIALIZATION][SERVER][INFO] Removing Extreme Recipe from Avaritia with the output of: Ultimate Stew
+[INITIALIZATION][SERVER][INFO] Adding Extreme recipe minecraft:craft_tweaker/extreme/shapeless/ultimate_stew for Ultimate Stew
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: cyclic.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: ex2.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: Furnace.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: IE.zs}
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Diamond
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Diamond
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Diamond
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Diamond
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Iron Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Iron Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Iron Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Iron Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Gold Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Gold Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Gold Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Gold Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Steel Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Steel Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Steel Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Steel Grit
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Leather
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Leather
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Leather
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Leather
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Diamond
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Pulverized Iron
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Pulverized Gold
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Leather
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Nether Brick
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Brick
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Dust
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Prismarine Shard
+[INITIALIZATION][SERVER][INFO] Adding Bottling Machine Recipe for Bottle o' Enchanting
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Crushed Netherrack
+[INITIALIZATION][SERVER][INFO] Adding Crusher Recipe for Crushed Endstone
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: lore.zs}
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <torchmaster:mega_torch>: "Stops Mob Spawns in a"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <torchmaster:mega_torch>: "64 Block Radius"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <appliedenergistics2:material:13>: "Can be found in meteorites in Aroma1997´s dimension or crafted"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <appliedenergistics2:material:14>: "Can be found in meteorites in Aroma1997´s dimension or crafted"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <appliedenergistics2:material:15>: "Can be found in meteorites in Aroma1997´s dimension or crafted"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <appliedenergistics2:material:19>: "Can be found in meteorites in Aroma1997´s dimension or crafted"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <exnihilocreatio:block_sieve>: "Requires a Mesh"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:5>: "Requires a Mesh"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:5>: "Only sieves compressed blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:4>: "Requires a Mesh"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:4>: "Only sieves compressed blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:3>: "Requires a Mesh"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:3>: "Only sieves compressed blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:2>: "Requires a Mesh"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:2>: "Only sieves compressed blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:1>: "Requires a Mesh"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve:1>: "Only sieves compressed blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve>: "Requires a Mesh"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:heavy_sieve>: "Only sieves compressed blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:compressed_hammer_wood>: "Hammers Compressed Blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:compressed_hammer_stone>: "Hammers Compressed Blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:compressed_hammer_iron>: "Hammers Compressed Blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:compressed_hammer_gold>: "Hammers Compressed Blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <excompressum:compressed_hammer_diamond>: "Hammers Compressed Blocks"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <exnihilocreatio:block_crucible:1>: "Following makes lava"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <exnihilocreatio:block_crucible:1>: "Cobblestone"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <exnihilocreatio:block_crucible:1>: "Granite"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <exnihilocreatio:block_crucible:1>: "Diorite"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <exnihilocreatio:block_crucible:1>: "Andesite"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <exnihilocreatio:block_crucible_wood>: "Vanilla minecraft saplings and leaves makes water"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <mysticalagradditions:stuff:3>: "Drops from the Ender Dragon"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <chickens:spawn_egg>.withTag({ChickenType: {id: "chickens:smartchicken"}}): "Right click vanilla chicken with book"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <chickens:spawn_egg>.withTag({ChickenType: {id: "morechickens:mramericanchick"}}): "Right click vanilla chicken with black banner"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <chickens:spawn_egg>.withTag({ChickenType: {id: "morechickens:boopbeepchick"}}): "Right click vanilla chicken with grass block"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <chickens:spawn_egg>.withTag({ChickenType: {id: "morechickens:funwaychick"}}): "Right click vanilla chicken with tnt"
+[INITIALIZATION][SERVER][INFO] Adding tooltip for <chickens:spawn_egg>.withTag({ChickenType: {id: "morechickens:chickenosto"}}): "Right click vanilla chicken with cake"
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: mekanism.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: mysticalagradditions.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: ProjectE.zs}
+[INITIALIZATION][SERVER][INFO] Adding Extreme recipe avaritia:craft_tweaker_shaped_transmutation table for Transmutation Table
+[INITIALIZATION][SERVER][INFO] Adding Extreme recipe avaritia:craft_tweaker_shaped_transmutation tablet for Transmutation Tablet
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: remove.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: shapedrecipes.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: shapelessrecipes.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: TE.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: tinkers.zs}
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: TP.zs}
+[INITIALIZATION][SERVER][INFO] Completed script loading in: 375ms
+[POSTINITIALIZATION][SERVER][INFO] Removing recipes for various outputs
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <minecraft:stick> * 16
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <minecraft:wooden_sword>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <minecraft:wooden_pickaxe>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <minecraft:wooden_shovel>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <minecraft:wooden_axe>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <minecraft:wooden_hoe>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <natura:nether_bookshelves>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <natura:nether_bookshelves:1>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <natura:nether_bookshelves:2>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <natura:nether_bookshelves:3>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <minecraft:crafting_table>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <minecraft:trapdoor> * 2
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <tp:emerald_multi>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shaped recipes for <mysticalagradditions:dragon_egg_seeds>
+[POSTINITIALIZATION][SERVER][INFO] 1 removed
+[POSTINITIALIZATION][SERVER][INFO] Removing Shapeless recipes for <minecraft:wheat_seeds> * 2
+[POSTINITIALIZATION][SERVER][INFO] Removing 2 Shapeless recipes.
+[POSTINITIALIZATION][SERVER][INFO] Removing Shapeless recipes for <minecraft:wheat_seeds> * 2
+[POSTINITIALIZATION][SERVER][INFO] Removing 0 Shapeless recipes.
+[POSTINITIALIZATION][SERVER][INFO] Removing Shapeless recipes for <bigreactors:ingotmetals:1>
+[POSTINITIALIZATION][SERVER][INFO] Removing 1 Shapeless recipes.
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Obsidian AIOT with name ct_shapeless2042504949
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Cable Facade - Glass with name ct_shaped138365123
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Nether Star Crux with name ct_shaped-11697388
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Dragon Egg Crux with name ct_shaped-233526559
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Awakened Draconium Crux with name ct_shaped113484743
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Gem Leggings with name ct_shapeless-2090792985
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Alchemical Chest with name ct_shaped1654797133
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Philosopher's Stone with name ct_shaped-100105648
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Plastic with name ct_shaped43619784
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Ink Black Chicken Egg with name ct_shaped-804546029
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Red Chicken Egg with name ct_shaped-653031542
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Cactus Green Chicken Egg with name ct_shaped174781707
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Cocoa Brown Chicken Egg with name ct_shaped780741516
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Lapis Blue Chicken Egg with name ct_shaped-260194035
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Purple Chicken Egg with name ct_shaped1750086030
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Cyan Chicken Egg with name ct_shaped1336099855
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Light Gray Chicken Egg with name ct_shaped1611186576
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Gray Chicken Egg with name ct_shaped1944653585
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Pink Chicken Egg with name ct_shaped696540306
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Lime Chicken Egg with name ct_shaped851262122
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Yellow Chicken Egg with name ct_shaped780658987
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Light Blue Chicken Egg with name ct_shaped-1080106068
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Magenta Chicken Egg with name ct_shaped1572047661
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Orange Chicken Egg with name ct_shaped-1999330386
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Bone White Chicken Egg with name ct_shaped1141402927
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Flint Chicken with name ct_shaped505941503
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Sand Chicken with name ct_shaped107958070
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Log Chicken with name ct_shaped1066454298
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Deep Dark Portal with name ct_shaped1379347945
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Mining Multitool with name ct_shaped-1401329622
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Dimension Builder with name ct_shaped-1801284364
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Stone Rod with name ct_shaped505164050
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Stone Hammer with name ct_shaped-1084252291
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Cobblestone Generator with name ct_shaped-664605672
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Cobblestone Generator with name ct_shaped-1142076350
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped-510149107
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped925968393
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped1223508938
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped-1553185292
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped-1104526222
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped339192459
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped-919011218
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped301457648
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped356352173
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped1537620812
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped95171375
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped1127431752
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped1906951916
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped2037492657
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Elevator with name ct_shaped-51462605
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Sieve with name ct_shaped-963099483
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for String Mesh with name ct_shaped-96181370
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Flint Stiffened Mesh with name ct_shaped-1245762611
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Iron Stiffened Mesh with name ct_shaped891318984
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Diamond Stiffened Mesh with name ct_shaped-1872923061
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Wrench with name ct_shaped737101671
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Crucible with name ct_shaped212271925
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Sponge with name ct_shaped514620619
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Sponge with name ct_shaped-1018459736
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Bucket with name ct_shaped669812876
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Bucket with name ct_shaped24870067
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Bucket with name ct_shaped1352648880
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Green Slimy Dirt with name ct_shaped-342176602
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Blue Slimy Dirt with name ct_shaped1073674079
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Purple Slimy Dirt with name ct_shaped-446251522
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Magma Slimy Dirt with name ct_shaped1293809821
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Engineer's Blueprint with name ct_shaped425182788
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Engineer's Blueprint with name ct_shaped393854870
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Engineer's Blueprint with name ct_shaped-1892438260
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Engineer's Blueprint with name ct_shaped388769735
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Engineer's Blueprint with name ct_shaped2110570358
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for End Rod with name ct_shaped1846699189
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Klein Star Ein with name ct_shaped-550551090
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Klein Star Zwei with name ct_shaped244126004
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Klein Star Drei with name ct_shaped1116592147
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Klein Star Vier with name ct_shaped1437068018
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Klein Star Sphere with name ct_shaped1757543889
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Klein Star Omega with name ct_shaped2078019760
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Bread Slice with name ct_shaped858851131
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Shears with name ct_shaped1466307553
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Dragon Helmet with name ct_shaped1479346518
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Dragon Chestplate with name ct_shaped-1037924211
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Dragon Leggings with name ct_shaped298528398
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Dragon Boots with name ct_shaped-1771766558
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Trash Can with name ct_shaped-1024968609
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Fluid Trash Can with name ct_shaped-1269958395
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Black Balloon with name ct_shaped504595799
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Black Balloon with name ct_shaped1592193296
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Name Tag with name ct_shaped2084430725
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wired Modem with name ct_shaped-1615740992
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Item Rack with name ct_shaped-223932840
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Environmental Accumulation Core with name ct_shaped-1542138480
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Portal Charm with name ct_shaped-322274461
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Button with name ct_shaped-1093566831
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Pressure Plate with name ct_shaped1184216017
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Stick with name ct_shaped-512471949
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Bloodwood Sticks with name ct_shaped-679626864
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Fusewood Sticks with name ct_shaped886387309
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Darkwood Sticks with name ct_shaped1621588624
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Ghostwood Sticks with name ct_shaped-1829232560
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Sword with name ct_shaped-1320710213
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Pickaxe with name ct_shaped1509951448
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Shovel with name ct_shaped-1607156064
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Axe with name ct_shaped1172084508
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Hoe with name ct_shaped1307610237
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Ghostwood Bookshelf with name ct_shaped-1976729712
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Bloodwood Bookshelf with name ct_shaped1748356719
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Darkwood Bookshelf with name ct_shaped-420682680
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Fusewood Bookshelf with name ct_shaped1705245217
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Crafting Table with name ct_shaped578703179
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Wooden Trapdoor with name ct_shaped1316852785
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Aluminum Ingot with name ct_shaped902824333
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Uranium Block with name ct_shaped1132615638
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Emerald Paxel with name ct_shaped46381290
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Dragon Egg Seeds with name ct_shaped-1311268348
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Sand with name ct_shapeless343421355
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Red Sand with name ct_shapeless1683992921
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Porcelain Clay with name ct_shapeless-1033349058
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Lava Bucket with name ct_shapeless1499494194
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Water Bucket with name ct_shapeless847209754
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Seeds with name ct_shapeless-277218337
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Dough with name ct_shapeless-299095090
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Barley Seed with name ct_shapeless-730729894
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Yellorium Ingot with name ct_shapeless-1030342170
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Uranium Ingot with name ct_shapeless1220386703
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Yellorium Block with name ct_shapeless-317014822
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Uranium Block with name ct_shapeless-133495044
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Glowing Mushroom with name ct_shapeless1447794220
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Tin Gear with name ct_shaped283261010
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Bronze Gear with name ct_shaped2124692552
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Steel Ingot with name ct_shaped-744442387
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Steel Ingot with name ct_shaped637488589
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Soul Sand with name ct_shapeless-927620648
+[POSTINITIALIZATION][SERVER][INFO] Adding shapeless recipe for Soul Sand with name ct_shapeless-767005319
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Growth Crystal with name ct_shaped-1372108245
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Growth Crystal Tier 2 with name ct_shaped1367087174
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Growth Crystal Tier 3 with name ct_shaped1060728121
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Infinity Water Bucket with name ct_shaped-1548344176
+[POSTINITIALIZATION][SERVER][INFO] Adding furnace recipe for <minecraft:redstone>
+[POSTINITIALIZATION][SERVER][INFO] Adding furnace recipe for <minecraft:redstone_block>
+[POSTINITIALIZATION][SERVER][INFO] Adding furnace recipe for <snad:snad>
+[POSTINITIALIZATION][SERVER][INFO] Adding furnace recipe for <snad:snad:1>
+[POSTINITIALIZATION][SERVER][INFO] Removing 1 Mekanism Combiner Recipe(s) for <ic2:resource:4>
+[POSTINITIALIZATION][SERVER][INFO] Removing 1 Mekanism Combiner Recipe(s) for <ic2:resource:4>
+[POSTINITIALIZATION][SERVER][INFO] Removing 1 Mekanism Crusher Recipe(s) for <minecraft:sand>
+[POSTINITIALIZATION][SERVER][INFO] Adding 1 Mekanism Enrichment Chamber Recipe(s) for <thermalfoundation:material:68> * 2
+[POSTINITIALIZATION][SERVER][INFO] Adding 1 Mekanism Combiner Recipe(s) for <ic2:resource:4>
+[POSTINITIALIZATION][SERVER][INFO] Adding 1 Mekanism Combiner Recipe(s) for <ic2:resource:4>
+[POSTINITIALIZATION][SERVER][INFO] Adding 1 Mekanism Crusher Recipe(s) for <minecraft:dirt>
+[POSTINITIALIZATION][SERVER][INFO] Adding 1 Mekanism Crusher Recipe(s) for <minecraft:sand>
+[POSTINITIALIZATION][SERVER][INFO] Adding 1 Mekanism Crusher Recipe(s) for <exnihilocreatio:block_dust>
+[POSTINITIALIZATION][SERVER][INFO] Adding 1 Mekanism Crusher Recipe(s) for <exnihilocreatio:block_netherrack_crushed>
+[POSTINITIALIZATION][SERVER][INFO] Adding 1 Mekanism Crusher Recipe(s) for <exnihilocreatio:block_endstone_crushed>
+[AVAILABLE][SERVER][INFO] Removing 0 Crusher Recipe(s) for Unknown item
+[AVAILABLE][SERVER][INFO] Removing 0 Crusher Recipe(s) for Unknown item
+[AVAILABLE][SERVER][INFO] Removing 0 Crusher Recipe(s) for Unknown item
+[AVAILABLE][SERVER][INFO] Removing 0 Crusher Recipe(s) for Unknown item
+[AVAILABLE][SERVER][INFO] Removing 0 Crusher Recipe(s) for Unknown item
+[AVAILABLE][SERVER][INFO] Altering Crusher Recipe(s) for <minecraft:cobblestone>
+[AVAILABLE][SERVER][INFO] Altering Crusher Recipe(s) for <minecraft:gravel>
+[AVAILABLE][SERVER][INFO] Altering Pulverizer Recipe(s) for <minecraft:cobblestone>
+[AVAILABLE][SERVER][INFO] Altering Pulverizer Recipe(s) for <minecraft:gravel>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <minecraft:sand> and <exnihilocreatio:item_ore_aluminium:2>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:material:865> and <exnihilocreatio:item_ore_aluminium:1>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:material:866> and <exnihilocreatio:item_ore_aluminium:1>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <minecraft:sand> and <exnihilocreatio:item_ore_aluminium:1>
+[AVAILABLE][SERVER][INFO] Altering Pulverizer Recipe(s) for <minecraft:netherrack>
+[AVAILABLE][SERVER][INFO] Altering RedstoneFurnace Recipe(s) for <bigreactors:dustmetals>
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@575f8b9e"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@44f56d1e"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@58fd2a8a"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@3767dbb4"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@3fec9668"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@48534b"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@3bcf7ef1"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@31c1c553"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@7d00fd4e"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@3f902bae"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@7f68e25b"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@40bc4bb8"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@3a2c346c"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@45fb5dc"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@3c9df536"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@1e5e8896"
+[AVAILABLE][SERVER][INFO] Adding 1 Crusher Recipe(s) for "net.minecraft.item.crafting.Ingredient@450a4065"
+[AVAILABLE][SERVER][INFO] Altering Crusher Recipe(s) for <minecraft:gravel>
+[AVAILABLE][SERVER][INFO] Altering Crusher Recipe(s) for <minecraft:dirt>
+[AVAILABLE][SERVER][INFO] Altering Crusher Recipe(s) for <minecraft:sand>
+[AVAILABLE][SERVER][INFO] Altering Crusher Recipe(s) for <exnihilocreatio:block_dust>
+[AVAILABLE][SERVER][INFO] Altering Crusher Recipe(s) for <exnihilocreatio:block_netherrack_crushed>
+[AVAILABLE][SERVER][INFO] Altering Crusher Recipe(s) for <exnihilocreatio:block_endstone_crushed>
+[AVAILABLE][SERVER][INFO] Adding 1 Empowerer Recipe(s) for <projecte:item.pe_covalence_dust> * 40
+[AVAILABLE][SERVER][INFO] Adding 1 Empowerer Recipe(s) for <projecte:item.pe_covalence_dust:1> * 40
+[AVAILABLE][SERVER][INFO] Adding 1 Empowerer Recipe(s) for <projecte:item.pe_covalence_dust:2> * 40
+[AVAILABLE][SERVER][INFO] Adding 1 Empowerer Recipe(s) for <projecte:item.pe_repair_talisman>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <appliedenergistics2:material:15>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <appliedenergistics2:material:14>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <appliedenergistics2:material:13>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <appliedenergistics2:material:19>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <appliedenergistics2:material:19>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <minecraft:iron_ore>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <minecraft:gold_ore>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:ore>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:ore:1>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:ore:4>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:ore:3>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:ore:2>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:ore:5>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <mekanism:oreblock>
+[AVAILABLE][SERVER][INFO] Altering Pulverizer Recipe(s) for <minecraft:gravel>
+[AVAILABLE][SERVER][INFO] Altering Pulverizer Recipe(s) for <minecraft:dirt>
+[AVAILABLE][SERVER][INFO] Altering Pulverizer Recipe(s) for <minecraft:sand>
+[AVAILABLE][SERVER][INFO] Altering Pulverizer Recipe(s) for <exnihilocreatio:block_dust>
+[AVAILABLE][SERVER][INFO] Altering PhytogenicInsolator Recipe(s) for <mysticalagriculture:grains_of_infinity_essence>
+[AVAILABLE][SERVER][INFO] Altering PhytogenicInsolator Recipe(s) for <mysticalagriculture:grains_of_infinity_essence> * 2
+[AVAILABLE][SERVER][INFO] Altering PhytogenicInsolator Recipe(s) for <mysticalagriculture:grains_of_infinity_essence> * 3
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <enderio:item_alloy_ingot>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <enderio:item_alloy_ingot>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <enderio:item_alloy_ingot>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <enderio:item_alloy_ingot>
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:material:132> * 3
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:material:132> * 3
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:material:132> * 2
+[AVAILABLE][SERVER][INFO] Altering InductionSmelter Recipe(s) for <thermalfoundation:material:132>
+[AVAILABLE][SERVER][INFO] Altering Pulverizer Recipe(s) for <exnihilocreatio:block_netherrack_crushed>
+[AVAILABLE][SERVER][INFO] Altering Pulverizer Recipe(s) for <exnihilocreatio:block_endstone_crushed>
+[AVAILABLE][SERVER][INFO] Altering RedstoneFurnace Recipe(s) for <ic2:ingot:8>
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:stone> * 648
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:stone> * 5832
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:stone> * 52488
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:stone> * 472392
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:stone> * 4251528
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:stone> * 38263752
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:dirt> * 648
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:dirt> * 5832
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:dirt> * 52488
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:dirt> * 472392
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:iron> * 648
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:iron> * 540
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:gold> * 648
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:obsidian> * 288
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:obsidian> * 288
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:obsidian> * 576
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:obsidian> * 1008
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:obsidian> * 432
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:obsidian> * 1152
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:obsidian> * 144
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:obsidian> * 432
+[AVAILABLE][SERVER][INFO] Altering Melting Recipe(s) for <liquid:obsidian> * 720
